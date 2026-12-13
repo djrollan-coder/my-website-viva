@@ -14,10 +14,10 @@ var translations = {
 "nav.contact": "Contacto",
 
         "hero.heading": "SONIDO PARA ESPACIOS",
-        "seo.h1Home": "Instalación de sonido ambiental en Alicante",
-        "seo.h1Services": "Sonorización comercial en Alicante",
-        "seo.h1Projects": "Proyectos de sonorización en Alicante",
-        "seo.h1Contact": "Presupuesto de sonido ambiental en Alicante",
+        "seo.h1Home": "Instalación de sonido ambiental en Madrid",
+        "seo.h1Services": "Sonorización comercial en Madrid",
+        "seo.h1Projects": "Proyectos de sonorización en Madrid",
+        "seo.h1Contact": "Presupuesto de sonido ambiental en Madrid",
         "nav.blog": "Blog",
         "nav.madrid": "Sonido en Madrid",
         "hero.titleMain": "Instalación de sistemas de música ambiental 70V/100V",
@@ -117,7 +117,7 @@ var translations = {
 
         "whyUs.title": "¿Por Qué Elegir VíaDomótica?",
         "whyUs.reason1.title": "Experiencia Probada",
-        "whyUs.reason1.desc": "Más de 15 años diseñando e instalando sistemas de sonido en Alicante y Comunidad Valenciana",
+        "whyUs.reason1.desc": "Más de 15 años diseñando e instalando sistemas de sonido en Madrid y alrededores",
         "whyUs.reason2.title": "2 Años de Garantía",
         "whyUs.reason2.desc": "Garantizamos la calidad de nuestro trabajo con 2 años de garantía completa",
         "whyUs.reason3.title": "Soluciones a Medida",
@@ -129,7 +129,7 @@ var translations = {
         "video.subtitle": "Vea cómo nuestro equipo profesional realiza la instalación de altavoces de techo",
 
         "gallery.title": "Galería de Proyectos",
-        "gallery.subtitle": "Algunos de nuestros trabajos realizados en Alicante y la Comunidad Valenciana",
+        "gallery.subtitle": "Algunos de nuestros trabajos realizados en Madrid y alrededores",
         "gallery.teamWork": "Trabajo en Equipo",
         "gallery.restaurant": "Restaurante",
         "gallery.mall": "Centro Comercial",
@@ -138,7 +138,7 @@ var translations = {
         "gallery.viewAll": "Ver Todos los Proyectos",
 
         "projects.title": "Proyectos Realizados",
-        "projects.subtitle": "Ejemplos de sonorización comercial instalada por nuestro equipo en Alicante y la Comunidad Valenciana",
+        "projects.subtitle": "Ejemplos de sonorización comercial instalada por nuestro equipo en Madrid y alrededores",
 
         "projects.p1.tag": "Restaurante",
         "projects.p1.title": "Restaurante — Alicante Centro",
@@ -263,10 +263,10 @@ var translations = {
 "nav.contact": "Contact",
 
         "hero.heading": "SOUND FOR SPACES",
-        "seo.h1Home": "Ambient sound installation in Alicante",
-        "seo.h1Services": "Commercial sound systems in Alicante",
-        "seo.h1Projects": "Sound installation projects in Alicante",
-        "seo.h1Contact": "Ambient sound quote in Alicante",
+        "seo.h1Home": "Ambient sound installation in Madrid",
+        "seo.h1Services": "Commercial sound systems in Madrid",
+        "seo.h1Projects": "Sound installation projects in Madrid",
+        "seo.h1Contact": "Ambient sound quote in Madrid",
         "nav.blog": "Blog",
         "nav.madrid": "Sound in Madrid",
         "hero.titleMain": "70V/100V Background Music System Installation",
@@ -366,7 +366,7 @@ var translations = {
 
         "whyUs.title": "Why Choose VíaDomótica?",
         "whyUs.reason1.title": "Proven Experience",
-        "whyUs.reason1.desc": "Over 15 years designing and installing sound systems in Alicante and the Valencian Community",
+        "whyUs.reason1.desc": "Over 15 years designing and installing sound systems",
         "whyUs.reason2.title": "2-Year Warranty",
         "whyUs.reason2.desc": "We guarantee the quality of our work with a full 2-year warranty",
         "whyUs.reason3.title": "Tailored Solutions",
@@ -378,7 +378,7 @@ var translations = {
         "video.subtitle": "Watch how our professional team installs ceiling speakers",
 
         "gallery.title": "Project Gallery",
-        "gallery.subtitle": "Some of our work carried out in Alicante and the Valencian Community",
+        "gallery.subtitle": "Some of our work carried out in Madrid and surroundings",
         "gallery.teamWork": "Teamwork",
         "gallery.restaurant": "Restaurant",
         "gallery.mall": "Shopping Centre",
